@@ -1,0 +1,110 @@
+# BSL Shaders v10 中文翻译
+
+#Profiles
+profile.MINIMUM=最低
+profile.LOW=低
+profile.MEDIUM=中
+profile.HIGH=高
+profile.ULTRA=极致
+
+#Screens
+screen.LIGHTING=光照
+screen.SHADOW=阴影设置
+screen.AO=环境光遮蔽
+screen.MATERIAL=材质
+screen.ENVIRONMENT=环境
+screen.CLOUDS=云
+screen.FOG=雾
+screen.SKY=天空
+screen.WATER=水
+screen.CAMERA=相机
+screen.COLOR=颜色
+screen.CGT=颜色分级与色调映射
+screen.ANTIALIASING=抗锯齿
+screen.EXTRAS=附加效果
+
+#Lighting
+option.SHADOW=实时阴影
+option.SHADOW.comment=启用实时动态阴影映射。
+
+option.shadowMapResolution=阴影贴图质量
+option.shadowMapResolution.comment=调整阴影贴图大小。§e[*]§r更高的分辨率提供更清晰的阴影，但会降低性能。
+value.shadowMapResolution.512=极低 (0.5K)
+value.shadowMapResolution.1024=低 (1K)
+value.shadowMapResolution.2048=中 (2K)
+value.shadowMapResolution.4096=高 (4K)
+value.shadowMapResolution.8192=极高 (8K)
+
+option.shadowDistance=阴影距离
+option.shadowDistance.comment=调整阴影渲染距离。
+value.shadowDistance.128=8 区块
+value.shadowDistance.256=16 区块
+value.shadowDistance.512=32 区块
+value.shadowDistance.1024=64 区块
+
+option.AO=环境光遮蔽
+option.AO.comment=在表面接触或交叉处添加柔和阴影。
+
+option.DESATURATION=去饱和度
+option.DESATURATION.comment=在较暗区域降低饱和度并添加一些色调。
+
+#Material
+option.ADVANCED_MATERIALS=高级材质
+option.ADVANCED_MATERIALS.comment=启用高光和法线贴图，使各种物体更具细节。
+
+option.REFLECTION=反射
+option.REFLECTION.comment=在水面和透明表面上启用反射。
+value.REFLECTION.0=§c关闭
+value.REFLECTION.1=天空与高光
+value.REFLECTION.2=完整
+
+option.PARALLAX=视差映射
+option.PARALLAX.comment=使用高度图在表面添加位移效果。
+
+#Environment
+option.LIGHT_SHAFT=体积光
+option.LIGHT_SHAFT.comment=从太阳/月亮添加体积光线。
+
+option.CLOUDS=云
+option.CLOUDS.comment=启用云层。
+value.CLOUDS.0=§c关闭
+value.CLOUDS.1=天空盒
+value.CLOUDS.2=体积云
+value.CLOUDS.3=原版
+
+option.FOG_DENSITY=主世界雾密度
+option.FOG_DENSITY.comment=调整主世界的雾密度。
+
+#Camera
+option.DOF=景深
+option.DOF.comment=启用相机对焦效果。
+
+option.MOTION_BLUR=动态模糊
+option.MOTION_BLUR.comment=启用基于相机运动的模糊效果。
+
+option.VIGNETTE=暗角
+option.VIGNETTE.comment=将屏幕边缘渐变为黑色。
+
+#Color
+option.EXPOSURE=曝光度
+option.EXPOSURE.comment=调整整体亮度。
+
+option.SATURATION=饱和度
+option.SATURATION.comment=调整所有颜色的饱和度。
+
+option.COLOR_GRADING=颜色分级
+option.COLOR_GRADING.comment=启用颜色分级。
+
+#Anti-aliasing
+option.FXAA=FXAA 抗锯齿
+option.FXAA.comment=启用快速近似抗锯齿，以最小的性能代价平滑边缘。
+
+option.TAA=TAA 抗锯齿
+option.TAA.comment=启用时间抗锯齿，通过智能帧混合改善细节和效果。
+
+option.SHARPEN=锐化
+option.SHARPEN.comment=减少模糊效果。
+
+#Extras
+option.WORLD_CURVATURE=世界曲率
+option.WORLD_CURVATURE.comment=启用世界曲率效果。
